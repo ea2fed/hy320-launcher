@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tile_hdmi" type="id" />
+    <item name="tile_apps" type="id" />
+    <item name="tile_projection" type="id" />
+    <item name="tile_keystone" type="id" />
+    <item name="tile_focus" type="id" />
+    <item name="tile_image" type="id" />
+    <item name="tile_sound" type="id" />
+    <item name="tile_wifi" type="id" />
+    <item name="tile_bt" type="id" />
+    <item name="tile_boot" type="id" />
+    <item name="tile_settings" type="id" />
+    <item name="tile_launcher" type="id" />
+    <item name="tile_tools" type="id" />
+</resources>

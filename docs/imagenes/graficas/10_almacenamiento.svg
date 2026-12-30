@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="titulo desc">
+<title id="titulo">Almacenamiento recuperado y PSS de procesos eliminados (fase 2F)</title>
+<desc id="desc">Medición real con Data-Free y suma de PSS de los tres procesos eliminados en reposo</desc>
+
+<text x="36.0" y="46.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="23" fill="#0A0F14" font-weight="bold" text-anchor="start">Almacenamiento recuperado y PSS de procesos eliminados (fase 2F)</text>
+<text x="36.0" y="70.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#5B6B78" font-weight="normal" text-anchor="start">Medición real con Data-Free y suma de PSS de los tres procesos eliminados en reposo</text>
+<rect x="40.0" y="96.0" width="880.0" height="190.0" rx="14" fill="#F7FAFC" stroke="#E3EBF0" stroke-width="1.2"/>
+<text x="62.0" y="130.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="15" fill="#0A0F14" font-weight="bold" text-anchor="start">Almacenamiento interno libre (Data-Free)</text>
+<text x="62.0" y="152.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#5B6B78" font-weight="normal" text-anchor="start">MiB · antes 1 878,6 MiB · después 2 201,8 MiB · ganancia medida +323,2 MiB</text>
+<text x="62.0" y="198.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" fill="#0A0F14" font-weight="bold" text-anchor="start">Antes</text>
+<rect x="170.0" y="180.0" width="555.8" height="30.0" rx="5" fill="#8FA3B3"/>
+<text x="733.8" y="200.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" fill="#0A0F14" font-weight="bold" text-anchor="start">1 878,6 MiB</text>
+<text x="62.0" y="248.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" fill="#0A0F14" font-weight="bold" text-anchor="start">Después</text>
+<rect x="170.0" y="230.0" width="555.8" height="30.0" rx="5" fill="#8FA3B3"/>
+<rect x="725.8" y="230.0" width="95.6" height="30.0" rx="5" fill="#4CE89C"/>
+<text x="829.4" y="250.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" fill="#0A0F14" font-weight="bold" text-anchor="start">2 201,8 MiB</text>
+<text x="773.6" y="250.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" fill="#163B2A" font-weight="bold" text-anchor="middle">+323,2 MiB</text>
+<text x="62.0" y="278.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">Ganancia = APK y datos privados de las 4 apps desinstaladas (Chrome, TV Browser, Aptoide y Aptoide TV).</text>
+<rect x="40.0" y="304.0" width="880.0" height="186.0" rx="14" fill="#F7FAFC" stroke="#E3EBF0" stroke-width="1.2"/>
+<text x="62.0" y="334.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="15" fill="#0A0F14" font-weight="bold" text-anchor="start">PSS de los procesos que dejan de existir en reposo</text>
+<text x="62.0" y="354.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#5B6B78" font-weight="normal" text-anchor="start">MB · suma directa 32,5 MB · no es un aumento neto de RAM disponible del sistema</text>
+<text x="278.0" y="394.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#0A0F14" font-weight="normal" text-anchor="end">com.android.toofifi</text>
+<rect x="290.0" y="380.0" width="433.3" height="20.0" rx="4" fill="#2E7A54"/>
+<text x="731.3" y="395.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#0A0F14" font-weight="bold" text-anchor="start">20,0 MB</text>
+<text x="278.0" y="424.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#0A0F14" font-weight="normal" text-anchor="end">android.rockchip.update.service</text>
+<rect x="290.0" y="410.0" width="147.3" height="20.0" rx="4" fill="#2E7A54"/>
+<text x="445.3" y="425.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#0A0F14" font-weight="bold" text-anchor="start">6,8 MB</text>
+<text x="278.0" y="454.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#0A0F14" font-weight="normal" text-anchor="end">com.mphotool.airplay</text>
+<rect x="290.0" y="440.0" width="123.5" height="20.0" rx="4" fill="#2E7A54"/>
+<text x="421.5" y="455.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#0A0F14" font-weight="bold" text-anchor="start">5,7 MB</text>
+<text x="36.0" y="512.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">El almacenamiento sí aumenta 323,2 MiB medidos. La memoria muestra la desaparición de 32,5 MB de PSS de procesos en reposo;</text>
+<text x="36.0" y="526.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">MemAvailable global varió por el estado de caché (393,7 → 374,2 MB en instantáneas) y no se atribuye a la optimización.</text>
+<text x="36.0" y="540.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">Datos: docs/data/optimizacion_2f.csv · Gráfica: scripts/generar_graficas.py</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="titulo desc">
+<title id="titulo">Consumo combinado de CPU: launcher + SurfaceFlinger + HWC</title>
+<desc id="desc">Suma de los tres porcentajes de un núcleo · benchmark de 61 s y monitor de 10 min. La suma supera el 100 % porque cada proceso se expresa como porcentaje de un núcleo y el dispositivo tiene varios. HWC = compositor de hardware (android.hardware.graphics.composer). No incluye otros procesos del sistema.</desc>
+
+<text x="36.0" y="46.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="23" fill="#0A0F14" font-weight="bold" text-anchor="start">Consumo combinado de CPU: launcher + SurfaceFlinger + HWC</text>
+<text x="36.0" y="70.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#5B6B78" font-weight="normal" text-anchor="start">Suma de los tres porcentajes de un núcleo · benchmark de 61 s y monitor de 10 min</text>
+<line x1="292.0" y1="100.0" x2="292.0" y2="412.0" stroke="#E3EBF0" stroke-width="1"/>
+<text x="292.0" y="430.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="middle">0,1 %</text>
+<line x1="462.0" y1="100.0" x2="462.0" y2="412.0" stroke="#E3EBF0" stroke-width="1"/>
+<text x="462.0" y="430.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="middle">1 %</text>
+<line x1="632.0" y1="100.0" x2="632.0" y2="412.0" stroke="#E3EBF0" stroke-width="1"/>
+<text x="632.0" y="430.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="middle">10 %</text>
+<line x1="802.0" y1="100.0" x2="802.0" y2="412.0" stroke="#E3EBF0" stroke-width="1"/>
+<text x="802.0" y="430.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="middle">100 %</text>
+<line x1="853.2" y1="100.0" x2="853.2" y2="412.0" stroke="#E3EBF0" stroke-width="1"/>
+<text x="853.2" y="430.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="middle">200 %</text>
+<line x1="292.0" y1="412.0" x2="870.0" y2="412.0" stroke="#B9C6D0" stroke-width="1"/>
+<text x="278.0" y="128.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#0A0F14" font-weight="bold" text-anchor="end">HTC original</text>
+<text x="278.0" y="145.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">HOME en reposo</text>
+<rect x="292.0" y="113.7" width="520.3" height="34.9" rx="4" fill="#8FA3B3"/>
+<text x="820.3" y="135.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#0A0F14" font-weight="bold" text-anchor="start">114,90 %</text>
+<text x="278.0" y="190.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#0A0F14" font-weight="bold" text-anchor="end">FLauncher 0.18.0</text>
+<text x="278.0" y="207.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">HOME en reposo</text>
+<rect x="292.0" y="176.1" width="537.5" height="34.9" rx="4" fill="#C3CFD8"/>
+<text x="837.5" y="197.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#0A0F14" font-weight="bold" text-anchor="start">145,09 %</text>
+<text x="278.0" y="253.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#0A0F14" font-weight="bold" text-anchor="end">HY320 Launcher 0.2.0</text>
+<text x="278.0" y="270.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">HOME · benchmark 61 s</text>
+<rect x="292.0" y="238.5" width="287.6" height="34.9" rx="4" fill="#7CCBA2"/>
+<text x="587.6" y="260.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#0A0F14" font-weight="bold" text-anchor="start">4,92 %</text>
+<text x="278.0" y="315.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#0A0F14" font-weight="bold" text-anchor="end">HY320 Launcher 0.3.0</text>
+<text x="278.0" y="332.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">app normal · benchmark 61 s</text>
+<rect x="292.0" y="300.9" width="292.3" height="34.9" rx="4" fill="#2E7A54"/>
+<text x="592.3" y="322.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#0A0F14" font-weight="bold" text-anchor="start">5,24 %</text>
+<text x="278.0" y="377.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#0A0F14" font-weight="bold" text-anchor="end">HY320 Launcher 0.3.0</text>
+<text x="278.0" y="394.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">HOME · monitor 10 min (2G)</text>
+<rect x="292.0" y="363.3" width="288.7" height="34.9" rx="4" fill="#4CE89C"/>
+<text x="588.7" y="384.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#0A0F14" font-weight="bold" text-anchor="start">4,99 %</text>
+<text x="870.0" y="92.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">escala logarítmica</text>
+<text x="36.0" y="462.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">La suma supera el 100 % porque cada proceso se expresa como porcentaje de un núcleo y el dispositivo tiene varios. HWC =</text>
+<text x="36.0" y="476.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">compositor de hardware (android.hardware.graphics.composer). No incluye otros procesos del sistema.</text>
+<text x="36.0" y="490.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">Datos: docs/data/rendimiento_launchers.csv · Gráfica: scripts/generar_graficas.py</text>
+</svg>

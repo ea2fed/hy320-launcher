@@ -1,0 +1,27 @@
+# Artefactos de compilación
+build/
+dist/
+*.idsig
+*.dex
+*.class
+
+# Claves y contraseñas: nunca en el repositorio
+*.jks
+*.keystore
+*.pass
+*.password
+*.p12
+keystore/
+
+# Entornos y editores
+.idea/
+*.iml
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Logs y temporales
+*.log
+*.tmp

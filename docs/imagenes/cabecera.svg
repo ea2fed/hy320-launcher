@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="HY320 Launcher: launcher minimalista para el proyector HY320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1720"/>
+      <stop offset="1" stop-color="#0A0F14"/>
+    </linearGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14301F"/>
+      <stop offset="1" stop-color="#0A0F14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <!-- Motivo de mosaicos tenue a la derecha -->
+  <g opacity="0.5">
+    <rect x="930" y="45" width="80" height="80" rx="16" fill="#121A21" stroke="#24323D"/>
+    <rect x="1022" y="45" width="80" height="80" rx="16" fill="#121A21" stroke="#24323D"/>
+    <rect x="1114" y="45" width="80" height="80" rx="16" fill="#121A21" stroke="#24323D"/>
+    <rect x="930" y="137" width="80" height="80" rx="16" fill="#121A21" stroke="#24323D"/>
+    <rect x="1022" y="137" width="80" height="80" rx="16" fill="#17222B" stroke="#2E7A54"/>
+    <rect x="1114" y="137" width="80" height="80" rx="16" fill="#121A21" stroke="#24323D"/>
+  </g>
+  <!-- Logotipo -->
+  <g transform="translate(52,50)">
+    <rect x="0" y="0" width="200" height="200" rx="44" fill="url(#logo)" stroke="#2E7A54" stroke-width="4"/>
+    <g transform="translate(22,22) scale(3.25)">
+      <path fill="#3EE08C" d="M9,15 h30 v7 l-4.5,9 h-21 L9,22 z"/>
+      <path fill="#14301F" d="M15,19 h3.6 v4 h-3.6 z M22.2,19 h3.6 v4 h-3.6 z M29.4,19 h3.6 v4 h-3.6 z"/>
+    </g>
+  </g>
+  <!-- Titular -->
+  <text x="292" y="128" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="62" font-weight="700" fill="#F2F6F9" letter-spacing="-1">HY320 Launcher</text>
+  <rect x="294" y="150" width="72" height="5" rx="2.5" fill="#4CE89C"/>
+  <text x="292" y="190" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="23" fill="#A7B8C6">Launcher minimalista para el proyector HY320</text>
+  <text x="292" y="228" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="19" fill="#4CE89C">HDMI primero · Android 11 · Sin permisos · GPL-3.0</text>
+</svg>

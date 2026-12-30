@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="titulo desc">
+<title id="titulo">Reducción de servicios y puertos TCP en escucha (fase 2F)</title>
+<desc id="desc">Antes y después del perfil personalizado; verificado de nuevo tras el reinicio de 2G</desc>
+
+<text x="36.0" y="46.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="23" fill="#0A0F14" font-weight="bold" text-anchor="start">Reducción de servicios y puertos TCP en escucha (fase 2F)</text>
+<text x="36.0" y="70.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#5B6B78" font-weight="normal" text-anchor="start">Antes y después del perfil personalizado; verificado de nuevo tras el reinicio de 2G</text>
+<rect x="40.0" y="100.0" width="420.0" height="322.0" rx="14" fill="#F7FAFC" stroke="#E3EBF0" stroke-width="1.2"/>
+<text x="62.0" y="134.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="15" fill="#0A0F14" font-weight="bold" text-anchor="start">Servicios activos</text>
+<text x="62.0" y="156.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#5B6B78" font-weight="normal" text-anchor="start">Registros ServiceRecord del sistema</text>
+<rect x="102.0" y="220.4" width="90.0" height="149.6" rx="6" fill="#8FA3B3"/>
+<text x="147.0" y="208.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" fill="#0A0F14" font-weight="bold" text-anchor="middle">44</text>
+<text x="147.0" y="392.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" fill="#5B6B78" font-weight="normal" text-anchor="middle">Antes de 2F</text>
+<rect x="272.0" y="261.2" width="90.0" height="108.8" rx="6" fill="#4CE89C"/>
+<text x="317.0" y="249.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" fill="#0A0F14" font-weight="bold" text-anchor="middle">32</text>
+<text x="317.0" y="392.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" fill="#5B6B78" font-weight="normal" text-anchor="middle">Después de 2F</text>
+<line x1="70.0" y1="370.0" x2="430.0" y2="370.0" stroke="#B9C6D0" stroke-width="1"/>
+<rect x="500.0" y="100.0" width="420.0" height="322.0" rx="14" fill="#F7FAFC" stroke="#E3EBF0" stroke-width="1.2"/>
+<text x="522.0" y="134.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="15" fill="#0A0F14" font-weight="bold" text-anchor="start">Puertos TCP en escucha</text>
+<text x="522.0" y="156.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#5B6B78" font-weight="normal" text-anchor="start">ss -ltn; solo IPv4/IPv6 en LISTEN</text>
+<rect x="562.0" y="214.2" width="90.0" height="155.8" rx="6" fill="#8FA3B3"/>
+<text x="607.0" y="202.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" fill="#0A0F14" font-weight="bold" text-anchor="middle">11</text>
+<text x="607.0" y="392.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" fill="#5B6B78" font-weight="normal" text-anchor="middle">Antes de 2F</text>
+<rect x="732.0" y="313.3" width="90.0" height="56.7" rx="6" fill="#4CE89C"/>
+<text x="777.0" y="301.3" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="20" fill="#0A0F14" font-weight="bold" text-anchor="middle">4</text>
+<text x="777.0" y="392.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" fill="#5B6B78" font-weight="normal" text-anchor="middle">Después de 2F</text>
+<line x1="530.0" y1="370.0" x2="890.0" y2="370.0" stroke="#B9C6D0" stroke-width="1"/>
+<text x="36.0" y="460.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">Servicios: −12 (toofifi 9, AirPlay 2, Rockchip 1). Puertos: desaparecen 7889, 7890, 8890, 10008, 10012, 10013 y 62110;</text>
+<text x="36.0" y="474.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">quedan 5555 (ADB), 8873 (Bluetooth, solo loopback), 14035 (audioserver) y 65528 (dbgserver). En el arranque de 2G apareció</text>
+<text x="36.0" y="488.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">de forma transitoria *:32500 (Plex, uid 10065) y se cerró al morir el proceso; estado estable tras 2G: 4 puertos.</text>
+<text x="36.0" y="502.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">Datos: docs/data/optimizacion_2f.csv · Gráfica: scripts/generar_graficas.py</text>
+</svg>

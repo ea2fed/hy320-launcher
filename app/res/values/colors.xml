@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF0A0F14</color>
+    <color name="panel">#FF121A21</color>
+    <color name="tile">#FF17222B</color>
+    <color name="tile_focus">#FF1E4434</color>
+    <color name="tile_stroke">#FF33475A</color>
+    <color name="tile_primary">#FF14301F</color>
+    <color name="tile_primary_focus">#FF215B3F</color>
+    <color name="primary_stroke">#FF2E7A54</color>
+    <color name="text">#FFF2F6F9</color>
+    <color name="text_focus">#FFFFFFFF</color>
+    <color name="dim">#FFA7B8C6</color>
+    <color name="accent">#FF4CE89C</color>
+    <color name="accent_soft">#FF1D5740</color>
+    <color name="error">#FFFF8A80</color>
+    <color name="divider">#FF24323D</color>
+</resources>

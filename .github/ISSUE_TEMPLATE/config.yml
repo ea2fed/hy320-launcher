@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Informar de una vulnerabilidad (privado)
+    url: https://github.com/ea2fed/hy320-launcher/security/advisories/new
+    about: No publiques vulnerabilidades con detalles explotables en una incidencia pública. Usa Security Advisories.
+  - name: Documentación y guía de instalación
+    url: https://github.com/ea2fed/hy320-launcher/blob/main/docs/INSTALACION.md
+    about: Antes de abrir una incidencia, revisa la documentación y la solución de problemas.

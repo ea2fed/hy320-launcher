@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="610" viewBox="0 0 960 610" role="img" aria-labelledby="titulo desc">
+<title id="titulo">Redibujado de la interfaz en reposo</title>
+<desc id="desc">Fotogramas por ventana de 61 s: los del launcher (gfxinfo) y los compuestos por SurfaceFlinger (frame-counter)</desc>
+
+<text x="36.0" y="46.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="23" fill="#0A0F14" font-weight="bold" text-anchor="start">Redibujado de la interfaz en reposo</text>
+<text x="36.0" y="70.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#5B6B78" font-weight="normal" text-anchor="start">Fotogramas por ventana de 61 s: los del launcher (gfxinfo) y los compuestos por SurfaceFlinger (frame-counter)</text>
+<line x1="84.0" y1="430.0" x2="920.0" y2="430.0" stroke="#E3EBF0" stroke-width="1"/>
+<text x="74.0" y="434.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">0</text>
+<line x1="84.0" y1="358.1" x2="920.0" y2="358.1" stroke="#E3EBF0" stroke-width="1"/>
+<text x="74.0" y="362.1" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">1.000</text>
+<line x1="84.0" y1="286.2" x2="920.0" y2="286.2" stroke="#E3EBF0" stroke-width="1"/>
+<text x="74.0" y="290.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">2.000</text>
+<line x1="84.0" y1="214.3" x2="920.0" y2="214.3" stroke="#E3EBF0" stroke-width="1"/>
+<text x="74.0" y="218.3" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">3.000</text>
+<line x1="84.0" y1="142.4" x2="920.0" y2="142.4" stroke="#E3EBF0" stroke-width="1"/>
+<text x="74.0" y="146.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">4.000</text>
+<line x1="84.0" y1="430.0" x2="920.0" y2="430.0" stroke="#B9C6D0" stroke-width="1"/>
+<rect x="84.0" y="88.0" width="14.0" height="14.0" rx="3" fill="#2E7A54"/>
+<text x="104.0" y="100.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" fill="#0A0F14" font-weight="normal" text-anchor="start">Launcher (gfxinfo)</text>
+<rect x="260.0" y="88.0" width="14.0" height="14.0" rx="3" fill="#8FA3B3"/>
+<text x="280.0" y="100.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" fill="#0A0F14" font-weight="normal" text-anchor="start">SurfaceFlinger (frame-counter)</text>
+<rect x="127.8" y="189.8" width="36.8" height="240.2" rx="4" fill="#2E7A54"/>
+<text x="146.2" y="183.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">3.341</text>
+<rect x="170.6" y="188.3" width="36.8" height="241.7" rx="4" fill="#8FA3B3"/>
+<text x="189.0" y="182.3" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">3.361</text>
+<text x="167.6" y="450.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">HTC original</text>
+<text x="167.6" y="465.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10" fill="#5B6B78" font-weight="normal" text-anchor="middle">HOME en reposo</text>
+<rect x="295.0" y="430.0" width="36.8" height="0.0" rx="4" fill="#2E7A54"/>
+<text x="313.4" y="424.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">0,0</text>
+<rect x="337.8" y="145.5" width="36.8" height="284.5" rx="4" fill="#8FA3B3"/>
+<text x="356.2" y="139.5" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">3.957</text>
+<text x="334.8" y="450.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">FLauncher 0.18.0</text>
+<text x="334.8" y="465.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10" fill="#5B6B78" font-weight="normal" text-anchor="middle">HOME en reposo</text>
+<rect x="462.2" y="430.0" width="36.8" height="0.0" rx="4" fill="#2E7A54"/>
+<text x="480.6" y="424.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">0,0</text>
+<rect x="505.0" y="421.7" width="36.8" height="8.3" rx="4" fill="#8FA3B3"/>
+<text x="523.4" y="415.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">116</text>
+<text x="502.0" y="450.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">HY320 Launcher</text>
+<text x="502.0" y="465.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10" fill="#5B6B78" font-weight="normal" text-anchor="middle">HOME · benchmark 61 s</text>
+<rect x="629.4" y="430.0" width="36.8" height="0.0" rx="4" fill="#2E7A54"/>
+<text x="647.8" y="424.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">0,0</text>
+<rect x="672.2" y="421.6" width="36.8" height="8.4" rx="4" fill="#8FA3B3"/>
+<text x="690.6" y="415.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">117</text>
+<text x="669.2" y="450.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">HY320 Launcher</text>
+<text x="669.2" y="465.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10" fill="#5B6B78" font-weight="normal" text-anchor="middle">app normal · benchmark 61 s</text>
+<rect x="796.6" y="430.0" width="36.8" height="0.0" rx="4" fill="#2E7A54"/>
+<text x="815.0" y="424.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">0,0</text>
+<rect x="839.4" y="421.7" width="36.8" height="8.3" rx="4" fill="#8FA3B3"/>
+<text x="857.8" y="415.7" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">115</text>
+<text x="836.4" y="450.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11.5" fill="#0A0F14" font-weight="bold" text-anchor="middle">HY320 Launcher</text>
+<text x="836.4" y="465.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10" fill="#5B6B78" font-weight="normal" text-anchor="middle">HOME · monitor 10 min (2G)</text>
+<text x="36.0" y="486.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">La barra del launcher es 0 en todas las variantes de HY320 Launcher (no dibuja en reposo). FLauncher marca 0 en gfxinfo pero</text>
+<text x="36.0" y="500.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">SurfaceFlinger sigue componiendo a ~64,5 fps: el coste está en el compositor. HTC redibuja ~55 fps. El monitor final 2G</text>
+<text x="36.0" y="514.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">(606 s) dibujó 0 fotogramas del launcher y 1 142 de SurfaceFlinger (1,88 fps; equivalente a 114,9 por 61 s).</text>
+<text x="36.0" y="528.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">Datos: docs/data/rendimiento_launchers.csv · Gráfica: scripts/generar_graficas.py</text>
+</svg>

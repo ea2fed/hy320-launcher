@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HY320 Launcher</string>
+    <string name="tagline">Proyector · HDMI</string>
+    <string name="hint_footer">Flechas: mover · OK: abrir · Atrás: volver</string>
+
+    <string name="tile_hdmi">HDMI</string>
+    <string name="tile_hdmi_sub">Entrada HDMI2</string>
+    <string name="tile_apps">Aplicaciones</string>
+    <string name="tile_apps_sub">Instaladas</string>
+    <string name="tile_projection">Proyección</string>
+    <string name="tile_projection_sub">Menú de proyección</string>
+    <string name="tile_keystone">Trapezoidal</string>
+    <string name="tile_keystone_sub">Corrección</string>
+    <string name="tile_focus">Enfoque</string>
+    <string name="tile_focus_sub">Manual y automático</string>
+    <string name="tile_image">Imagen</string>
+    <string name="tile_image_sub">Modo de imagen</string>
+    <string name="tile_sound">Sonido</string>
+    <string name="tile_sound_sub">Volumen y salida</string>
+    <string name="tile_wifi">Wi-Fi</string>
+    <string name="tile_wifi_sub">Red inalámbrica</string>
+    <string name="tile_bt">Bluetooth</string>
+    <string name="tile_bt_sub">Emparejamiento</string>
+    <string name="tile_boot">Fuente de arranque</string>
+    <string name="tile_boot_sub">Inicio en HDMI (OEM)</string>
+    <string name="tile_settings">Ajustes originales</string>
+    <string name="tile_settings_sub">Ajustes HTC</string>
+    <string name="tile_launcher">Launcher original</string>
+    <string name="tile_launcher_sub">Inicio HTC</string>
+    <string name="tile_tools">Herramientas</string>
+    <string name="tile_tools_sub">Desarrollo, diagnóstico y sistema</string>
+
+    <string name="apps_title">Aplicaciones instaladas</string>
+    <string name="apps_empty">No se han encontrado aplicaciones lanzables.</string>
+    <string name="apps_hint">OK: abrir · Atrás: volver al inicio</string>
+
+    <string name="err_generic">No se pudo abrir «%1$s»: actividad no disponible.</string>
+    <string name="err_denied">No se pudo abrir «%1$s»: el sistema denegó el acceso.</string>
+    <string name="err_volume">Volumen no disponible desde aquí: usa las teclas + y − del mando.</string>
+
+    <string name="hint_keystone">Elige «Corrección trapezoidal» en el menú de proyección.</string>
+    <string name="focus_title">Enfoque</string>
+    <string name="focus_msg">El enfoque manual se abre con las teclas de enfoque del mando (F+ / F−): el sistema muestra el diálogo de enfoque y las flechas Izquierda/Derecha mueven el motor.\n\nEl enfoque automático está activo en este equipo. No hay una pantalla OEM accesible desde una aplicación normal para esta función, por lo que este acceso no se invoca desde aquí.</string>
+    <string name="focus_ok">Entendido</string>
+    <string name="sound_title">Sonido</string>
+    <string name="sound_volume">Volumen</string>
+    <string name="sound_output">Salida de audio</string>
+    <string name="sound_cancel">Cancelar</string>
+
+    <!-- Herramientas (0.3.0) -->
+    <string name="tools_title">Herramientas</string>
+    <string name="tools_subtitle">Desarrollo, sistema y diagnóstico</string>
+    <string name="tools_hint">OK: abrir · Atrás: volver al inicio</string>
+    <string name="tools_sec_dev">Desarrollo y depuración</string>
+    <string name="tools_sec_system">Sistema</string>
+    <string name="tools_sec_diag">Diagnóstico</string>
+    <string name="tools_sec_about">Acerca de</string>
+
+    <string name="tool_dev_title">Opciones para desarrolladores</string>
+    <string name="tool_dev_sub">Ajustes de desarrollo de Android</string>
+    <string name="tool_usb_title">USB y depuración</string>
+    <string name="tool_usb_sub">Información y aviso sobre el modo USB</string>
+    <string name="tool_oem_title">Ajustes avanzados OEM</string>
+    <string name="tool_oem_sub">Otros ajustes del fabricante</string>
+    <string name="tool_apps_title">Administración de aplicaciones</string>
+    <string name="tool_apps_sub">Aplicaciones instaladas (Ajustes de Android)</string>
+    <string name="tool_network_title">Red y conectividad</string>
+    <string name="tool_network_sub">Redes de Android TV</string>
+    <string name="tool_sysinfo_title">Información del dispositivo (Android)</string>
+    <string name="tool_sysinfo_sub">Acerca de de Android TV</string>
+    <string name="tool_diag_title">Diagnóstico e información</string>
+    <string name="tool_diag_sub">Hardware, memoria, pantalla, red y launcher</string>
+    <string name="tool_about_title">Acerca de HY320 Launcher</string>
+    <string name="tool_about_sub">Versión, licencia GPL-3.0 y créditos</string>
+    <string name="tool_unavailable">No disponible en este firmware</string>
+    <string name="tool_sub_no_disponible">%1$s · no disponible</string>
+    <string name="tool_unavailable_title">No disponible</string>
+    <string name="tool_unavailable_msg">Este firmware no ofrece la pantalla «%1$s». No se ha abierto nada.</string>
+    <string name="tool_component_missing_msg">Este firmware no ofrece el menú «%1$s».</string>
+    <string name="tool_back">Atrás</string>
+
+    <string name="dev_disabled_title">Opciones para desarrolladores desactivadas</string>
+    <string name="dev_disabled_msg">Las opciones para desarrolladores están desactivadas en este equipo, por lo que Android no muestra esa pantalla.\n\nPara activarlas manualmente:\n1. Abre «Ajustes» de Android TV.\n2. Entra en «Preferencias del dispositivo» → «Acerca de».\n3. Pulsa 7 veces «Número de compilación».\n4. Vuelve a este menú.\n\nHY320 Launcher no cambia esta opción ni ningún ajuste de depuración.</string>
+    <string name="dev_open_settings">Abrir Ajustes</string>
+    <string name="dev_ok">Entendido</string>
+    <string name="dev_noscreen_title">Pantalla no disponible</string>
+    <string name="dev_noscreen_msg">Este firmware no expone la pantalla estándar de «Opciones para desarrolladores».\n\nPuedes intentar abrirla desde «Ajustes» de Android TV: Preferencias del dispositivo → Acerca de.\n\nHY320 Launcher no cambia ningún ajuste de depuración.</string>
+
+    <string name="usb_info_title">USB y depuración</string>
+    <string name="usb_info_msg">Este firmware no incluye la pantalla estándar de configuración USB de Android (android.settings.USB_SETTINGS).\n\nEl modo USB y la depuración se gestionan en los ajustes del fabricante («Ajustes avanzados OEM» → Otros ajustes). Las opciones OEM de desarrollo solo aparecen si el firmware las tiene habilitadas.\n\nADVERTENCIA: cambiar el «modo de dispositivo USB» (USB Device Mode) puede hacer que el proyector deje de funcionar como dispositivo USB: se pueden perder ADB, ratones, teclados o almacenamiento USB, y puede ser necesario reiniciar o usar el mando por infrarrojos para recuperar el control.\n\nHY320 Launcher no lee ni modifica ADB, la depuración USB, el desbloqueo OEM ni el modo USB. Abre los ajustes OEM solo si sabes lo que haces.</string>
+    <string name="usb_open_oem">Abrir ajustes OEM</string>
+    <string name="usb_close">Cerrar</string>
+
+    <!-- Diagnóstico e información (0.3.0) -->
+    <string name="di_title">Diagnóstico e información</string>
+    <string name="di_hint">OK: abrir · Atrás: volver</string>
+    <string name="di_refresh">Actualizar datos</string>
+    <string name="di_refresh_sub">Vuelve a leer los valores ahora</string>
+    <string name="di_status_title">Estado del sistema (Android)</string>
+    <string name="di_status_sub">Pantalla «Estado» de Android TV</string>
+    <string name="di_about_title">Acerca de Android (sistema)</string>
+    <string name="di_about_sub">Modelo, versión y actualizaciones</string>
+    <string name="di_updated">Datos actualizados a las %1$s</string>
+    <string name="di_sec_device">Dispositivo (datos declarados por Android)</string>
+    <string name="di_sec_cpu">Procesador</string>
+    <string name="di_sec_system">Sistema</string>
+    <string name="di_sec_mem">Memoria</string>
+    <string name="di_sec_storage">Almacenamiento interno</string>
+    <string name="di_sec_display">Pantalla</string>
+    <string name="di_sec_network">Red (sin permisos)</string>
+    <string name="di_note_declared">Fabricante, modelo, hardware y placa son los valores que declara Android; esta aplicación no puede verificarlos en el hardware.</string>
+    <string name="di_mf">Fabricante</string>
+    <string name="di_model">Modelo</string>
+    <string name="di_brand">Marca</string>
+    <string name="di_device">Dispositivo</string>
+    <string name="di_build">Compilación</string>
+    <string name="di_android">Versión de Android</string>
+    <string name="di_sdk">Nivel de API</string>
+    <string name="di_build_type">Tipo de compilación</string>
+    <string name="di_hardware">Hardware</string>
+    <string name="di_board">Placa</string>
+    <string name="di_soc">SoC (declarado)</string>
+    <string name="di_soc_na">No disponible en Android 11</string>
+    <string name="di_cores">Núcleos</string>
+    <string name="di_arch">Arquitectura</string>
+    <string name="di_cpuinfo">CPU (cpuinfo)</string>
+    <string name="di_cpuinfo_na">No accesible</string>
+    <string name="di_kernel">Kernel</string>
+    <string name="di_uptime">Tiempo de actividad</string>
+    <string name="di_uptime_days">%1$d d %2$02d:%3$02d:%4$02d</string>
+    <string name="di_uptime_hms">%1$02d:%2$02d:%3$02d</string>
+    <string name="di_launcher">Launcher predeterminado</string>
+    <string name="di_launcher_this">%1$s (%2$s) — este launcher</string>
+    <string name="di_launcher_other">%1$s (%2$s)</string>
+    <string name="di_launcher_none">Sin launcher predeterminado (selector del sistema)</string>
+    <string name="di_version">HY320 Launcher</string>
+    <string name="di_version_value">%1$s (código %2$d)</string>
+    <string name="di_ram_total">RAM total</string>
+    <string name="di_ram_avail">RAM disponible</string>
+    <string name="di_storage_total">Total</string>
+    <string name="di_storage_avail">Disponible</string>
+    <string name="di_resolution">Resolución</string>
+    <string name="di_density">Densidad</string>
+    <string name="di_density_value">%1$d ppp (×%2$s)</string>
+    <string name="di_ifaces">Interfaces</string>
+    <string name="di_no_ifaces">Android 11 no permite enumerar las interfaces de red de una aplicación sin permisos. Para ver la dirección IP y las direcciones del sistema usa «Estado del sistema (Android)» o «Red y conectividad».</string>
+    <string name="di_net_note">Esta aplicación no solicita permisos de red, ubicación ni Internet: no muestra el SSID, la intensidad de señal ni el estado de conexión.</string>
+    <string name="di_unknown">—</string>
+    <string name="di_mb">%1$d MB</string>
+    <string name="di_gb">%1$s GB</string>
+
+    <!-- Acerca de y licencia (0.3.0) -->
+    <string name="about_title">Acerca de</string>
+    <string name="about_version">Versión %1$s (código %2$d)</string>
+    <string name="about_desc">Launcher minimalista y original para el proyector HY320: sin publicidad, sin telemetría, sin permisos y sin acceso a Internet.</string>
+    <string name="about_license_h">Licencia</string>
+    <string name="about_license">Software libre publicado bajo la Licencia Pública General de GNU, versión 3 (GPL-3.0). Se distribuye SIN NINGUNA GARANTÍA.</string>
+    <string name="about_affil_h">Aviso</string>
+    <string name="about_affil">Proyecto independiente. No está afiliado ni respaldado por HTC, Allwinner, Askey ni los fabricantes del proyector HY320. Los nombres de productos y marcas pertenecen a sus respectivos propietarios.</string>
+    <string name="about_source_h">Código fuente</string>
+    <string name="about_source">El código fuente de este programa se ofrece bajo los términos de la GPL-3.0.</string>
+    <string name="about_license_open">Ver texto de la licencia (GPL-3.0)</string>
+    <string name="about_license_sub">Texto completo de la Licencia Pública General de GNU v3</string>
+    <string name="license_title">Licencia GPL-3.0</string>
+    <string name="license_error">No se pudo leer el texto de la licencia.</string>
+    <string name="license_hint">Atrás: volver</string>
+</resources>

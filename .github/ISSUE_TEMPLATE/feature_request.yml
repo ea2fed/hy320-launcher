@@ -1,0 +1,43 @@
+name: Propuesta de mejora
+description: Sugiere una mejora compatible con la filosofía del proyecto.
+title: "[Mejora] "
+labels: ["mejora"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        HY320 Launcher prioriza sencillez, **cero permisos**, cero red y solo
+        mecanismos públicos de Android. Las propuestas que pidan permisos, Internet,
+        servicios en segundo plano o componentes no exportados se descartarán.
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema o necesidad
+      description: ¿Qué problema real resuelve la propuesta?
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+      description: Describe la idea y cómo encaja con las reglas de CONTRIBUTING.md.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+      description: Otras opciones y por qué no se eligen.
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo o firmware probado (opcional)
+      description: Sin número de serie, IP, SSID ni MAC.
+      placeholder: "HY320, Android 11, build…"
+  - type: checkboxes
+    id: reglas
+    attributes:
+      label: Reglas del proyecto
+      options:
+        - label: La propuesta no requiere permisos nuevos, Internet, servicios en segundo plano ni componentes no exportados.
+          required: true

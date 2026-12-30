@@ -1,0 +1,67 @@
+name: Error o problema
+description: Informa de un fallo reproducible en HY320 Launcher.
+title: "[Error] "
+labels: ["error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar HY320 Launcher. **No incluyas datos personales**
+        (IP, SSID, BSSID, MAC, número de serie, cuentas, correo) en capturas, logs o
+        texto. Para vulnerabilidades usa el canal privado de SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Versión y variante
+      description: "Por ejemplo: 0.3.0, variante HOME"
+      placeholder: "0.3.0 · normal / HOME"
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Dispositivo y firmware
+      description: Modelo y build de firmware aproximada, sin número de serie.
+      placeholder: "HY320, Android 11, UI_Veng.projector.…"
+    validations:
+      required: true
+  - type: dropdown
+    id: mando
+    attributes:
+      label: Método de entrada usado
+      options:
+        - Mando original
+        - Mando IR / Flipper Zero
+        - Teclado
+        - Ratón
+        - Varios
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      description: Qué hiciste, en qué pantalla o mosaico, y con qué entrada.
+      placeholder: "1. Abrir HY320 Launcher… 2. …"
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Comportamiento esperado
+    validations:
+      required: true
+  - type: textarea
+    id: real
+    attributes:
+      label: Comportamiento real
+      description: Si puedes, incluye la salida filtrada de logcat, revisada y sin datos personales.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacidad
+    attributes:
+      label: Privacidad
+      options:
+        - label: He revisado el texto, capturas y logs y no incluyen datos personales ni secretos.
+          required: true

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="titulo desc">
+<title id="titulo">Consumo de CPU de SurfaceFlinger</title>
+<desc id="desc">Porcentaje de un núcleo · misma prueba y mismas condiciones que la gráfica de CPU del launcher. SurfaceFlinger es el compositor del sistema, no forma parte de HY320 Launcher. En el monitor final de 2G (HOME, arranque limpio) consume 3,49 %; en el monitor en caliente tras 2F fue 6,07 % (no atribuible al launcher).</desc>
+
+<text x="36.0" y="46.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="23" fill="#0A0F14" font-weight="bold" text-anchor="start">Consumo de CPU de SurfaceFlinger</text>
+<text x="36.0" y="70.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#5B6B78" font-weight="normal" text-anchor="start">Porcentaje de un núcleo · misma prueba y mismas condiciones que la gráfica de CPU del launcher</text>
+<line x1="292.0" y1="100.0" x2="292.0" y2="412.0" stroke="#E3EBF0" stroke-width="1"/>
+<text x="292.0" y="430.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="middle">0,1 %</text>
+<line x1="484.7" y1="100.0" x2="484.7" y2="412.0" stroke="#E3EBF0" stroke-width="1"/>
+<text x="484.7" y="430.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="middle">1 %</text>
+<line x1="677.3" y1="100.0" x2="677.3" y2="412.0" stroke="#E3EBF0" stroke-width="1"/>
+<text x="677.3" y="430.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="middle">10 %</text>
+<line x1="870.0" y1="100.0" x2="870.0" y2="412.0" stroke="#E3EBF0" stroke-width="1"/>
+<text x="870.0" y="430.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="middle">100 %</text>
+<line x1="292.0" y1="412.0" x2="870.0" y2="412.0" stroke="#B9C6D0" stroke-width="1"/>
+<text x="278.0" y="128.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#0A0F14" font-weight="bold" text-anchor="end">HTC original</text>
+<text x="278.0" y="145.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">HOME en reposo</text>
+<rect x="292.0" y="113.7" width="522.2" height="34.9" rx="4" fill="#8FA3B3"/>
+<text x="822.2" y="135.2" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#0A0F14" font-weight="bold" text-anchor="start">51,34 %</text>
+<text x="278.0" y="190.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#0A0F14" font-weight="bold" text-anchor="end">FLauncher 0.18.0</text>
+<text x="278.0" y="207.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">HOME en reposo</text>
+<rect x="292.0" y="176.1" width="540.1" height="34.9" rx="4" fill="#C3CFD8"/>
+<text x="840.1" y="197.6" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#0A0F14" font-weight="bold" text-anchor="start">63,59 %</text>
+<text x="278.0" y="253.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#0A0F14" font-weight="bold" text-anchor="end">HY320 Launcher 0.2.0</text>
+<text x="278.0" y="270.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">HOME · benchmark 61 s</text>
+<rect x="292.0" y="238.5" width="294.3" height="34.9" rx="4" fill="#7CCBA2"/>
+<text x="594.3" y="260.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#0A0F14" font-weight="bold" text-anchor="start">3,37 %</text>
+<text x="278.0" y="315.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#0A0F14" font-weight="bold" text-anchor="end">HY320 Launcher 0.3.0</text>
+<text x="278.0" y="332.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">app normal · benchmark 61 s</text>
+<rect x="292.0" y="300.9" width="302.8" height="34.9" rx="4" fill="#2E7A54"/>
+<text x="602.8" y="322.4" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#0A0F14" font-weight="bold" text-anchor="start">3,73 %</text>
+<text x="278.0" y="377.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#0A0F14" font-weight="bold" text-anchor="end">HY320 Launcher 0.3.0</text>
+<text x="278.0" y="394.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">HOME · monitor 10 min (2G)</text>
+<rect x="292.0" y="363.3" width="297.3" height="34.9" rx="4" fill="#4CE89C"/>
+<text x="597.3" y="384.8" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" fill="#0A0F14" font-weight="bold" text-anchor="start">3,49 %</text>
+<text x="870.0" y="92.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" fill="#5B6B78" font-weight="normal" text-anchor="end">escala logarítmica</text>
+<text x="36.0" y="462.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">SurfaceFlinger es el compositor del sistema, no forma parte de HY320 Launcher. En el monitor final de 2G (HOME, arranque</text>
+<text x="36.0" y="476.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">limpio) consume 3,49 %; en el monitor en caliente tras 2F fue 6,07 % (no atribuible al launcher).</text>
+<text x="36.0" y="490.0" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="10.5" fill="#5B6B78" font-weight="normal" text-anchor="start">Datos: docs/data/rendimiento_launchers.csv · Gráfica: scripts/generar_graficas.py</text>
+</svg>

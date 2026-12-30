@@ -1,0 +1,7 @@
+serie,condicion,n,cpu_launcher_pct,cpu_sf_pct,cpu_hwc_pct,pss_mb,temp_cpu_c,temp_gpu_c,frames_launcher_61s,sf_frames_61s,fuente,nota
+HTC original,HOME en reposo; benchmark 61 s,9,53.22,51.34,10.34,63.92,62.22,60.78,3341.22,3360.89,"Fases 2D, 2D.1 y 2D.2 (9 ciclos de 61 s)","Media de ciclos; launcher propietario del firmware"
+FLauncher 0.18.0,HOME en reposo; benchmark 61 s,9,69.36,63.59,12.14,135.56,68.11,66.38,0.00,3956.78,"Fases 2D, 2D.1 y 2D.2 (9 ciclos de 61 s)","0 fotogramas del launcher en gfxinfo pero SurfaceFlinger sigue a ~64 fps"
+HY320 Launcher 0.2.0,HOME en reposo; benchmark 61 s,3,0.30,3.37,1.25,32.93,59.93,59.20,0.00,116.00,"Fase 2D.3 (3 ciclos de 61 s)","Versión estable anterior"
+HY320 Launcher 0.3.0,App normal; benchmark 61 s,3,0.28,3.73,1.23,26.87,60.30,58.83,0.00,116.67,"Fase 2D.3 (3 ciclos de 61 s)","Misma app 0.3.0 probada como app normal antes de fijarla como HOME"
+HY320 Launcher 0.3.0,"HOME; monitor 10,1 min (estado tras 2F)",30,0.20,6.07,1.04,38.48,59.57,58.40,0.00,115.30,"Fase 2F (30 muestras × 20 s)","Monitor en caliente tras cambios de debloating; SF más alto, no atribuible al launcher"
+HY320 Launcher 0.3.0,"HOME; monitor 10,1 min (arranque limpio, referencia final)",30,0.19,3.49,1.31,27.29,59.67,58.32,0.00,114.90,"Fase 2G (30 muestras × 20 s, 606 s)","Referencia final; 30/30 muestras con el launcher en primer plano; 0 errores"
